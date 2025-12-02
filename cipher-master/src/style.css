@@ -1,0 +1,75 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #3b8d99, #6b6b83, #aa4b6b);
+  background-size: 300% 300%;
+  animation: gradientShift 10s ease infinite;
+  text-align: center;
+  padding: 40px;
+  color: white;
+}
+
+@keyframes gradientShift {
+  0% { background-position: 0% 50%; }
+  50% { background-position: 100% 50%; }
+  100% { background-position: 0% 50%; }
+}
+
+.title {
+  font-size: 40px;
+  margin-bottom: 25px;
+  text-shadow: 2px 2px 8px rgba(0,0,0,0.4);
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 16px;
+  padding: 25px;
+  width: 90%;
+  max-width: 600px;
+  margin: auto;
+  backdrop-filter: blur(10px);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}
+
+textarea, input {
+  width: 100%;
+  border-radius: 10px;
+  border: none;
+  padding: 12px;
+  margin-bottom: 15px;
+  font-size: 16px;
+}
+
+textarea {
+  height: 110px;
+  resize: none;
+}
+
+.buttons {
+  margin: 20px 0;
+}
+
+.btn {
+  padding: 12px 25px;
+  font-size: 16px;
+  border-radius: 10px;
+  cursor: pointer;
+  border: none;
+  margin: 10px;
+  transition: 0.25s;
+  font-weight: bold;
+}
+
+.btn-encode {
+  background: #4CAF50;
+  color: white;
+}
+
+.btn-decode {
+  background: #d9534f;
+  color: white;
+}
+
+.btn:hover {
+  transform: scale(1.07);
+}

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Cifrado César Mejorado</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1 class="title">🔐 Cifrado César</h1>
+
+  <div class="card">
+    <textarea id="inputText" placeholder="Escribe tu mensaje..."></textarea>
+
+    <label>Desplazamiento (offset):</label>
+    <input type="number" id="offset" min="1" />
+
+    <div class="buttons">
+      <button id="encodeBtn" class="btn btn-encode">Cifrar</button>
+      <button id="decodeBtn" class="btn btn-decode">Descifrar</button>
+    </div>
+
+    <h3>Resultado:</h3>
+    <textarea id="result" readonly></textarea>
+  </div>
+
+  <script type="module" src="index.js"></script>
+</body>
+</html>
+
